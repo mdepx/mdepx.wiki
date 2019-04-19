@@ -1,6 +1,6 @@
 OsFive uses GNU make-based build mechanism.
 
-The master makefile has to be located in your app directory and named Makefile or GNUmakefile. This makefile has to include osfive internal set of makefiles that describe building rules, library and kernel files loading, toolchain to use, etc. The entire set is loaded by "default.mk".
+The master makefile has to be located in your app directory and named Makefile or GNUmakefile. This makefile has to include osfive internal set of makefiles that describe building rules, library and kernel files to load, toolchain to use, etc. The entire set is loaded by "default.mk".
 
 Build system is not recursive, so make is called only once to build entire application.
 
