@@ -5,7 +5,9 @@ The master makefile has to be located in your app directory and named Makefile o
 Build system is not recursive, so make is called only once to build entire application.
 
 Variables that must be defined in the master Makefile are:
-* APP -- your app name, for example: stm32l4-test
+### APP
+ your app name, for example stm32l4-test
+
 * MACHINE -- the machine you target. OsFive supports three machines: arm, mips and riscv.
 * OBJECTS -- list of object files of your application. Note the extension of these files is ".o" for both C and Assembler files.
 * LDSCRIPT -- an ldscript that will be passed to linker to link your application.
