@@ -28,8 +28,7 @@ Variables that must be defined in the master Makefile are:
 
 ### Example
 
-`
-APP = stm32l4-test
+`APP = stm32l4-test
 MACHINE = arm
 
 LDSCRIPT = ${CURDIR}/ldscript
@@ -39,5 +38,4 @@ OBJECTS = main.o test.o
 KERNEL = malloc sched
 LIBRARIES = libc
 
-CFLAGS = -mcpu=cortex-m4 -g -nostdlib -nostdinc
-`
+CFLAGS = -mcpu=cortex-m4 -g -nostdlib -nostdinc`
