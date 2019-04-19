@@ -6,7 +6,8 @@ Build system is not recursive, so make is called only once to build entire appli
 
 Variables that must be defined in the master Makefile are:
 #### APP
-  Your app name, for example stm32l4-test
+  Your app name, for example
+`APP = stm32l4`
 
 #### MACHINE
   The machine you target. OsFive supports three machines: arm, mips and riscv.
