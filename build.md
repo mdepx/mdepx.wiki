@@ -6,29 +6,38 @@ Build system is not recursive, so make is called only once to build entire appli
 
 Variables that must be defined in the master Makefile are:
 #### APP
-  Your app name, for example
-`APP = stm32l4`
+  Your app name.
 
 #### MACHINE
   The machine you target. OsFive supports three machines: arm, mips and riscv.
-`MACHINE = arm`
 
 #### OBJECTS
   The list of object files of your application. Note the extension of these files is ".o" for both C and Assembler files. The path of entries must be relative to your application directory.
-`OBJECTS = main.o test.o`
 
 #### LDSCRIPT
   An ldscript that will be passed to linker to link your application.
-`LDSCRIPT = ${CURDIR}/ldscript`
 
 #### KERNEL
   A set of kernel options. Based on this some files will be included and some not included to the build. All available options you can find in sys/conf/files.
-`KERNEL = malloc sched`
 
 #### LIBRARIES
   Indicate which libraries to include to the build. A small set of libraries included to OsFive and can be found in lib/.
-`LIBRARIES = libc`
 
 #### CFLAGS
   A C compiler flags that will be passed to compiler.
-`CFLAGS = -mcpu=cortex-m4 -g -nostdlib -nostdinc`
+
+### Example
+
+`
+APP = stm32l4-test
+MACHINE = arm
+
+LDSCRIPT = ${CURDIR}/ldscript
+
+OBJECTS = main.o test.o
+
+KERNEL = malloc sched
+LIBRARIES = libc
+
+CFLAGS = -mcpu=cortex-m4 -g -nostdlib -nostdinc
+`
