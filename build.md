@@ -25,6 +25,6 @@ Variables that must be defined in the master Makefile are:
 #### CFLAGS
   A C compiler flags that will be passed to compiler.
 
-Note that there are variables used specially by GNU make, for example ${CURDIR}. More information is at [GNU Make Quick Reference](https://www.gnu.org/software/make/manual/html_node/Quick-Reference.html).
+Note there are several variables used specially by GNU make, for example ${CURDIR}. More information you can find at [GNU Make Quick Reference](https://www.gnu.org/software/make/manual/html_node/Quick-Reference.html).
 
 default.mk has to be included at the bottom of master Makefile.
